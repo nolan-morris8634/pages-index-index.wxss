@@ -1,0 +1,13 @@
+
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "莱博短视频",
+    "navigationBarBackgroundColor": "#101014",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#101014"
+  },
+  "style": "v2"
+}
