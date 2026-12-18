@@ -1,0 +1,33 @@
+
+<view class="play-page">
+
+  <view class="video-box">
+    <video
+      src="{{videoUrl}}"
+      controls
+      autoplay="{{false}}"
+      object-fit="contain"
+      show-fullscreen-btn
+    />
+  </view>
+
+  <view class="video-info">
+    <text class="video-title">{{videoTitle}}</text>
+    <text class="video-desc">精彩短剧，尽在莱博短视频</text>
+  </view>
+
+  <view class="episode-title">选择剧集</view>
+
+  <view class="episode-list">
+    <view
+      class="episode"
+      wx:for="{{episodes}}"
+      wx:key="id"
+      bindtap="selectEpisode"
+      data-id="{{item.id}}"
+    >
+      第{{item.id}}集
+    </view>
+  </view>
+
+</view>
