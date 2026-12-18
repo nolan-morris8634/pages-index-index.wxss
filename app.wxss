@@ -1,0 +1,19 @@
+
+page {
+  background-color: #101014;
+  color: #ffffff;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+view {
+  box-sizing: border-box;
+}
+
+text {
+  box-sizing: border-box;
+}
+
+button {
+  border-radius: 16rpx;
+}
